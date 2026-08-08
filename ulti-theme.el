@@ -11,6 +11,7 @@
 ;;; Code:
 
 (require 'color)
+(require 'cl-lib)
 
 (defvar ulti/theme-dir
   (file-name-directory (or load-file-name buffer-file-name default-directory))
@@ -69,38 +70,39 @@ DH, DS and DL are optional deltas added to H, S and L before conversion."
                        (expt (- b gray-val) 2))))
     (number-to-string (if (<= cube-dist gray-dist) cube-idx (+ 232 gray-idx)))))
 
-(defconst ulti/palette-spec
-  '(;; backgrounds
-    (base    232 0.28 0.12)
-    (surface 236 0.32 0.16)
-    (overlay 228 0.36 0.2)
+(eval-and-compile
+  (defconst ulti/palette-spec
+    '(;; backgrounds
+      (base    232 0.28 0.12)
+      (surface 236 0.32 0.16)
+      (overlay 228 0.36 0.2)
 
-    ;; foregrounds
-    (muted 225 0.16 0.42)
-    (faint 225 0.12 0.68)
-    (text  220 0.24 0.84)
-    (light 220 0.27 0.92)
+      ;; foregrounds
+      (muted 225 0.16 0.42)
+      (faint 225 0.12 0.68)
+      (text  220 0.24 0.84)
+      (light 220 0.27 0.92)
 
-    ;; contrast
-    (low  232 0.30 0.16)
-    (med  228 0.25 0.24)
-    (high 232 0.45 0.32)
+      ;; contrast
+      (low  232 0.30 0.16)
+      (med  228 0.25 0.24)
+      (high 232 0.45 0.32)
 
-    ;; accents
-    (whoswho    2   0.58 0.6)   ; red pumps, ANSI red
-    (sasaki     62  0.5  0.58)  ; pachycephalos green, ANSI green
-    (pageone    258 0.72 0.64)  ; page one purple, ANSI "yellow"
-    (ulti       330 0.81 0.74)  ; pink hair, ANSI "blue"
-    (drake      215 0.74 0.62)  ; blue hair, ANSI "magenta"
-    (blackmaria 195 0.6  0.7)   ; skirt, ANSI "cyan"
+      ;; accents
+      (whoswho    2   0.58 0.6)   ; red pumps, ANSI red
+      (sasaki     62  0.5  0.58)  ; pachycephalos green, ANSI green
+      (pageone    258 0.72 0.64)  ; page one purple, ANSI "yellow"
+      (ulti       330 0.81 0.74)  ; pink hair, ANSI "blue"
+      (drake      215 0.74 0.62)  ; blue hair, ANSI "magenta"
+      (blackmaria 195 0.6  0.7)   ; skirt, ANSI "cyan"
 
-    ;; brights for terminals
-    (sabretooth    whoswho    0.0 0.0 0.1)
-    (triceratops   sasaki     0.0 0.0 0.1)
-    (spinosaurus   pageone    0.0 0.0 0.1)
-    (pachycephalos ulti       0.0 0.0 0.1)
-    (allosaurus    drake      0.0 0.0 0.1)
-    (rosamygale    blackmaria 0.0 0.0 0.1)))
+      ;; brights for terminals
+      (sabretooth    whoswho    0.0 0.0 0.1)
+      (triceratops   sasaki     0.0 0.0 0.1)
+      (spinosaurus   pageone    0.0 0.0 0.1)
+      (pachycephalos ulti       0.0 0.0 0.1)
+      (allosaurus    drake      0.0 0.0 0.1)
+      (rosamygale    blackmaria 0.0 0.0 0.1))))
 
 (defun ulti/build-palette ()
   "Derive the full hex palette from `palette-spec'.
