@@ -1,6 +1,6 @@
-background-color=#131629
-text-color=#c7cbe4
-progress-color=over #2e324b
+background-color=#161827
+text-color=#ccd2df
+progress-color=over #2d344c
 
 [urgency=normal]
 border-color=#8861e5
