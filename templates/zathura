@@ -17,7 +17,7 @@ set notification-warning-bg     "{{sasaki}}"
 set notification-warning-fg     "{{base}}"
 
 set highlight-color             "rgba({{ulti-rgb}}, 0.5)"
-set highlight-active-color      "rgba({{pachycephlaos-rgb}}, 0.5)"
+set highlight-active-color      "rgba({{pachycephalos-rgb}}, 0.5)"
 set highlight-fg                "{{base}}"
 
 set completion-group-bg         "{{surface}}"
