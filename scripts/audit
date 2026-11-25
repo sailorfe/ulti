@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+emacs --batch -l ulti-ultramarine.el -f ultramarine-batch-audit

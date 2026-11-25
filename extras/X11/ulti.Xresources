@@ -1,22 +1,22 @@
 ! ulti colors for Xresources
 
 *background: #161827
-*foreground: #ccd2df
+*foreground: #ccd3e0
 
-*color0: #2d344c
-*color1: #d4615d
-*color2: #c5c95e
-*color3: #8861e5
-*color4: #f286bc
-*color5: #5692e5
-*color6: #84c9e0
-*color7: #ccd2df
+*color0: #2e344c
+*color1: #d4625e
+*color2: #c6c95e
+*color3: #8961e5
+*color4: #f287bd
+*color5: #5692e6
+*color6: #85c9e0
+*color7: #ccd3e0
 
-*color8: #2c3676
-*color9: #de8986
-*color10: #d3d684
-*color11: #a98cec
+*color8: #2d3776
+*color9: #df8986
+*color10: #d3d685
+*color11: #aa8dec
 *color12: #f7b5d6
-*color13: #82aeec
-*color14: #addbea
-*color15: #e5e8f0
+*color13: #83afec
+*color14: #addbeb
+*color15: #e5e9f0

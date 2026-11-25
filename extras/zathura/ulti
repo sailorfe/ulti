@@ -1,36 +1,36 @@
 set default-bg                  "#161827"
-set default-fg                  "#ccd2df"
+set default-fg                  "#ccd3e0"
 
-set statusbar-fg                "#ccd2df"
-set statusbar-bg                "#1b1d35"
+set statusbar-fg                "#ccd3e0"
+set statusbar-bg                "#1c1d36"
 
-set inputbar-bg                 "#202745"
-set inputbar-fg                 "#84c9e0"
+set inputbar-bg                 "#212845"
+set inputbar-fg                 "#85c9e0"
 
-set notification-bg             "#ccd2df"
+set notification-bg             "#ccd3e0"
 set notification-fg             "#161827"
 
-set notification-error-bg       "#d4615d"
+set notification-error-bg       "#d4625e"
 set notification-error-fg       "#161827"
 
-set notification-warning-bg     "#c5c95e"
+set notification-warning-bg     "#c6c95e"
 set notification-warning-fg     "#161827"
 
-set highlight-color             "rgba(242, 134, 188, 0.5)"
+set highlight-color             "rgba(242, 135, 189, 0.5)"
 set highlight-active-color      "rgba(247, 181, 214, 0.5)"
 set highlight-fg                "#161827"
 
-set completion-group-bg         "#1b1d35"
-set completion-group-fg         "#ccd2df"
+set completion-group-bg         "#1c1d36"
+set completion-group-fg         "#ccd3e0"
 
-set completion-bg               "#202745"
-set completion-fg               "#84c9e0"
+set completion-bg               "#212845"
+set completion-fg               "#85c9e0"
 
-set completion-highlight-fg     "#1b1d35"
-set completion-highlight-bg     "#5692e5"
+set completion-highlight-fg     "#1c1d36"
+set completion-highlight-bg     "#5692e6"
 
 set recolor-lightcolor          "#161827"
-set recolor-darkcolor           "#ccd2df"
+set recolor-darkcolor           "#ccd3e0"
 
 set recolor                     "false"
 set recolor-keephue             "false"

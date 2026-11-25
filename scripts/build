@@ -1,3 +1,4 @@
 #!/usr/bin/env bash
 
-emacs --batch -l ulti-theme.el -f ulti/export-all
+emacs --batch -l ulti-ultramarine.el -f ulti/export-extra
+emacs --batch -l ulti-ultramarine.el -f ulti/export-standalone
