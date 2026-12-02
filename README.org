@@ -2,7 +2,7 @@
 
 [[file:grim.png]]
 
-an emacs theme with automated ports written in pure emacs lisp, inspired by the tobiroppo from /one piece/. currently supports [[https://orgmode.org][org-mode]], [[https://github.com/jrblevin/markdown-mode][markdown-mode]], [[https://magit.vc/][magit]], [[https://github.com/minad/corfu][corfu]], and [[https://github.com/akermu/emacs-libvterm][vterm]].
+an emacs theme with automated ports built with [[https://codeberg.org/sailorfe/ultramarine][ultramarine]], inspired by the tobiroppo from /one piece/. currently supports [[https://orgmode.org][org-mode]], [[https://github.com/jrblevin/markdown-mode][markdown-mode]], [[https://github.com/minad/corfu][corfu]], and [[https://github.com/akermu/emacs-libvterm][vterm]].
 
 ** installation
 
@@ -62,12 +62,11 @@ or
 
 essentially dogfood coverage for packages and ports i do not use daily:
 
-- [ ] *magit*. i've only painted the most obvious faces.
 - [ ] *nvim* (0.12) as i haven't updated my installations since 0.11 (clearly).
 
 *** adding emacs packages
 
-if you've extended ulti with additional faces, especially for external packages, append them to [[file:ulti-theme.el][ulti-theme.el]] inside the =custom-theme-set-faces= list and open a pull request.
+if you've extended ulti with additional faces, especially for external packages, append them to [[file:ulti-ultramarine.el][ulti-ultramarine.el]] inside the =custom-theme-set-faces= list and open a pull request.
 
 *** adding extras
 
